@@ -1,0 +1,7 @@
+{
+  "name": "Citizen Issue Reporter",
+  "description": "A web application for citizens to report local issues, view public reports, and for administrators to manage and track the resolution of these issues.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
